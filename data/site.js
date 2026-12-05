@@ -6,11 +6,11 @@
 // 它们可以改成从网络接口实时取——而组件那边照样一个字都不用动。
 
 export const home = {
-  heroTitle: "关于我",
-  heroSubtitle: "项目，创意，灵感，心得，我的作品",
+  heroTitle: "lcy❤❤xx",
+  heroSubtitle: "我们的点点滴滴",
   featuredWork: {
-    kicker: "作品",
-    title: "文字实验室",
+    kicker: "我们的往事",
+    title: "来看看我们的往事",
     copy: "拼音和情绪，挖掘中文里的细节",
     linkLabel: "打开作品",
   },
@@ -21,6 +21,6 @@ export const home = {
 };
 
 export const textLab = {
-  heroTitle: "文字实验室",
+  heroTitle: "大一",
   heroSubtitle: "拼音和情绪，挖掘中文里的细节",
 };
